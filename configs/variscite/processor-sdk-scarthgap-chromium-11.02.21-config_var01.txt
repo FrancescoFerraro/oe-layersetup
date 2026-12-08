@@ -8,7 +8,7 @@ meta-browser,https://github.com/OSSystems/meta-browser.git,master,27ca52f635a31f
 meta-qt6,https://github.com/varigit/meta-qt6.git,6.8-var01,6af12321a16f97135b078170e931ea111dd74337,layers=
 meta-virtualization,https://git.yoctoproject.org/meta-virtualization,scarthgap,ee1ec1ee542389a3fc3692fdd232f9dd86c849a5,layers=
 meta-openembedded,https://git.openembedded.org/meta-openembedded,scarthgap,0f00f8b9a21950640da8c5707343e5540133f86e,layers=meta-networking:meta-python:meta-oe:meta-gnome:meta-filesystems:meta-multimedia
-meta-lts-mixins,https://git.yoctoproject.org/meta-lts-mixins,scarthgap/rust,aab2170013dc2e82444cc3acccba73574885b86c,layers=
+meta-lts-mixins,https://git.yoctoproject.org/meta-lts-mixins,scarthgap/rust,a8046d5ec53b1856169ac795aa87cb0d5db84c04,layers=
 meta-ti,https://git.yoctoproject.org/meta-ti,scarthgap,1b07747ad068ca7debcd3c7a6c8f9f9cb3ba4301,layers=meta-ti-extras:meta-beagle:meta-ti-bsp
 meta-arm,https://git.yoctoproject.org/meta-arm,scarthgap,0a4b911d9fd63ab29c4532a907fae3282dbdcfe4,layers=meta-arm:meta-arm-toolchain
 meta-clang,https://github.com/kraj/meta-clang,scarthgap,cc29beb210ab94eacc53bbd67e287e4e33ede342,layers=
